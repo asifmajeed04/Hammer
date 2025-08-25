@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+h1 {
+  font-family: 'Montserrat', sans-serif;
+}
+.he{
+    padding-right: 950px;
+    margin-right: 35px;
+    
+}
+
+.logo-image{
+  width: 60px;
+  height: 50px;
+  margin-left: 20px;
+  padding-bottom: 2px;
+  margin-bottom: 8px;
+}
+
+.logo-image:hover {
+    animation: rotateLogo 1.5s ease-out;
+}
+@keyframes rotateLogo {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: linear-gradient(135deg, #6f1d1b, #ab4242, #432818);
+  color: #b8cbd6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(7, 1, 1, 0.4);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding-right: 25px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+  
+}
+
+.nav-links li:hover{
+  background-color: rgb(151, 82, 82);
+  color: white;
+  padding: 3px;
+  border-radius: 4px;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-top: 80px; 
+}
+
+.sb{
+  border: 2px solid blue; 
+  border-radius: 4px;      
+  padding: 5px 10px;
+  gap: 20px;
+
+}
+.sb:hover{
+  border: 3px solid black;
+}
+
+.lb{
+  margin-left: 60%;
+}
+
+
+.nav-links a{
+    color: inherit;
+    text-decoration: none;
+}
+
+
